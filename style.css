@@ -1,0 +1,14 @@
+body {
+    background-color: #C76E00;
+}
+.tabuleiro {
+    width: 800px;
+    height: 900px;
+    margin-left: 500px;
+    margin-top: 20px;
+    box-shadow: 
+       0 0 10px rgb(179, 90, 8),
+       0 0 20px #a74f08,
+       0 0 40px #a05805;
+    border-radius: 10px;
+}
